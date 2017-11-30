@@ -58,7 +58,7 @@ Esta interface é divida em quatro colunas: **Pedidos Recebidos**, **Em preparo 
 
 ![sessão trabalho 2](https://i.imgur.com/JH3JB12.png)
 
-Quando pedidos chegarem eles aparecerão primeiro na coluna **Pedidos Recebidos**. Para aceitar o pedido e informar ao usuário que ele receberá seu pedido o administrador do sistema deve pressionar o botão  :heavy_check_mark: isto irá mover o pedido para a coluna ** Em preparo (cozinha)**
+Quando pedidos chegarem eles aparecerão primeiro na coluna **Pedidos Recebidos**. Para aceitar o pedido e informar ao usuário que ele receberá seu pedido o administrador do sistema deve pressionar o botão  :heavy_check_mark: isto irá mover o pedido para a coluna **Em preparo (cozinha)**
 
 ![sessão trabalho 3](https://i.imgur.com/foBgjUP.png)
 
