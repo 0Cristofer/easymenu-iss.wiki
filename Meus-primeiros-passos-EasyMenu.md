@@ -1,11 +1,11 @@
 # Bem-vindo ao _EasyMenu_!
 ### Você está preparado para modernizar seu estabelecimento?
 Esta página te guiará pelos primeiros passos na plataforma. Os tópicos cobertos serão:
-* Cadastro de seu Estabelecimento.
-* Cadastro de seu primeiro Produto.
-* Cadastro de sua primeira Categoria.
-* Cadastro de seu primeiro Cardápio.
-* Inicialização da sua primeira sessão de trabalho.
+* [Cadastrar seu estabelecimento](https://github.com/0Cristofer/easymenu-iss/wiki/Meus-primeiros-passos-EasyMenu/_edit#vamos-come%C3%A7ar-pelo-come%C3%A7o-com-o-cadastro-de-seu-estabelecimento)
+* [Cadastro de seu primeiro Produto.](https://github.com/0Cristofer/easymenu-iss/wiki/Meus-primeiros-passos-EasyMenu/_edit#cadastrando-seu-primeiro-produto)
+* [Cadastro de sua primeira Categoria.](https://github.com/0Cristofer/easymenu-iss/wiki/Meus-primeiros-passos-EasyMenu/_edit#cadastrando-categorias)
+* [Cadastro de seu primeiro Cardápio.](https://github.com/0Cristofer/easymenu-iss/wiki/Meus-primeiros-passos-EasyMenu/_edit#criando-um-card%C3%A1pio)
+* [Inicialização da sua primeira sessão de trabalho.](https://github.com/0Cristofer/easymenu-iss/wiki/Meus-primeiros-passos-EasyMenu/_edit#aberto-a-pedidos-inicie-sua-primeira-sess%C3%A3o-de-trabalho)
 
 ## Vamos começar pelo começo, com o cadastro de seu estabelecimento
 Ao executar o _EasyMenu_ a tela de login será exibida, aqui você deverá inserir seus dados para acessar o sistema. Porém como é sua primeira vez é necessário primeiro cadastrar seu estabelecimento.
@@ -54,4 +54,17 @@ A sessão de trabalho é uma analogia _EasyMenu_ para a ação de abrir a cozinh
 
 ![sessão trabalho](https://i.imgur.com/ohHqhPt.png)
 
-Esta interface é divida em quatro colunas: **Pedidos Recebidos**, **Em preparo (cozinha)**
+Esta interface é divida em quatro colunas: **Pedidos Recebidos**, **Em preparo (cozinha)**, **Pronto/Entrega** e **Finalizados**. Cada uma delas representa um status diferentes dos pedidos durante a sessão de trabalho. Mais informações e detalhes técnicos poderão ser obtidos no _Manual de operação EasyMenu_.
+
+![sessão trabalho 2](https://i.imgur.com/JH3JB12.png)
+
+Quando pedidos chegarem eles aparecerão primeiro na coluna **Pedidos Recebidos**. Para aceitar o pedido e informar ao usuário que ele receberá seu pedido o administrador do sistema deve pressionar o botão  :heavy_check_mark: isto irá mover o pedido para a coluna ** Em preparo (cozinha)**
+
+![sessão trabalho 3](https://i.imgur.com/foBgjUP.png)
+
+Conforme mais pedidos chegam eles irão popular todas as colunas da interface. **Recomendamos que o usuário administrador esteja interagindo com o sistema constantemente** para evitar atrasos na leitura dos pedidos e no envio dos mesmos.
+
+![sessao trabalho 4](https://i.imgur.com/v9s8VoX.png)
+
+## Considerações finais
+A plataforma _EasyMenu_ tem como missão trazer ao maior número possível de lugares a modernidade de cardápios inteligentes e controle de pedidos on-line integrado. Acreditamos que nosso modelo de negócio possa ajudar o seu negócio a crescer! Bem-vindo a familia _EasyMenu_
